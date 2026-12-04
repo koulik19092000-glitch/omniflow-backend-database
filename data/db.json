@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-12-04T14:50:11.304Z",
+  "exportedAt": "2026-12-04T14:50:38.193Z",
   "tenants": [
     {
       "id": "tenant-main",
@@ -237,6 +237,18 @@
     }
   ],
   "activities": [
+    {
+      "id": "act-e0aj7g1-mx93p64u",
+      "tenantId": "tenant-main",
+      "userId": "user-current",
+      "userName": "Current User",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80",
+      "action": "invited team member",
+      "targetType": "MEMBER",
+      "targetName": "kl",
+      "timestamp": "2026-12-04T14:50:35.982Z",
+      "details": "Role: member"
+    },
     {
       "id": "act-loig7wd-mx93oliy",
       "tenantId": "tenant-main",
@@ -542,6 +554,18 @@
       "designation": "Faculty Guide & Reviewer",
       "department": "Computer Science & Engineering",
       "joinedAt": "2026-10-01T06:46:35.503Z"
+    },
+    {
+      "name": "kl",
+      "email": "l@gmail.com",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+      "role": "member",
+      "status": "ACTIVE",
+      "designation": "Full Stack Developer",
+      "department": "Engineering",
+      "id": "user-6qbonon-mx93p64u",
+      "tenantId": "tenant-main",
+      "joinedAt": "2026-12-04T14:50:35.982Z"
     }
   ]
 }
