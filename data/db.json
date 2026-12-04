@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-12-04T14:58:52.155Z",
+  "exportedAt": "2026-12-04T14:58:55.289Z",
   "tenants": [
     {
       "id": "tenant-main",
@@ -202,7 +202,7 @@
       "projectId": "proj-4yq0966-mup6nra1",
       "title": "NO LOGIN",
       "description": "Created via rapid inline task adder.",
-      "status": "BACKLOG",
+      "status": "DONE",
       "priority": "MEDIUM",
       "assigneeId": "user-superadmin",
       "reporterId": "user-superadmin",
@@ -218,7 +218,7 @@
       "id": "task-z4mhp1q-mup7i2nh",
       "tenantId": "tenant-main",
       "createdAt": "2026-10-01T07:22:15.149Z",
-      "updatedAt": "2026-10-01T07:22:15.149Z"
+      "updatedAt": "2026-12-04T14:58:53.274Z"
     }
   ],
   "sprints": [],
@@ -240,6 +240,17 @@
     }
   ],
   "activities": [
+    {
+      "id": "act-8nlkr85-mx93ztuj",
+      "tenantId": "tenant-main",
+      "userId": "user-current",
+      "userName": "Current User",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80",
+      "action": "moved status to DONE on",
+      "targetType": "TASK",
+      "targetName": "NO LOGIN",
+      "timestamp": "2026-12-04T14:58:53.275Z"
+    },
     {
       "id": "act-0dbwtuo-mx93zrfi",
       "tenantId": "tenant-main",
