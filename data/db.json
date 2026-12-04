@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-12-04T14:58:48.248Z",
+  "exportedAt": "2026-12-04T14:58:52.155Z",
   "tenants": [
     {
       "id": "tenant-main",
@@ -180,7 +180,7 @@
       "projectId": "proj-4yq0966-mup6nra1",
       "title": "fix the back end",
       "description": "Created via rapid inline task adder.",
-      "status": "TODO",
+      "status": "DONE",
       "priority": "MEDIUM",
       "assigneeId": "user-superadmin",
       "reporterId": "user-superadmin",
@@ -196,7 +196,7 @@
       "id": "task-xm05giv-mup6o28r",
       "tenantId": "tenant-main",
       "createdAt": "2026-10-01T06:58:54.939Z",
-      "updatedAt": "2026-10-01T06:58:54.939Z"
+      "updatedAt": "2026-12-04T14:58:50.141Z"
     },
     {
       "projectId": "proj-4yq0966-mup6nra1",
@@ -240,6 +240,17 @@
     }
   ],
   "activities": [
+    {
+      "id": "act-0dbwtuo-mx93zrfi",
+      "tenantId": "tenant-main",
+      "userId": "user-current",
+      "userName": "Current User",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80",
+      "action": "moved status to DONE on",
+      "targetType": "TASK",
+      "targetName": "fix the back end",
+      "timestamp": "2026-12-04T14:58:50.142Z"
+    },
     {
       "id": "act-ibnqwaq-mx93zoes",
       "tenantId": "tenant-main",
