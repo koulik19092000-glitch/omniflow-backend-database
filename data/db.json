@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-12-04T14:58:40.419Z",
+  "exportedAt": "2026-12-04T14:58:42.688Z",
   "tenants": [
     {
       "id": "tenant-main",
@@ -68,7 +68,7 @@
       "description": "Created via rapid inline task adder.",
       "status": "TODO",
       "priority": "MEDIUM",
-      "assigneeId": "user-superadmin",
+      "assigneeId": "user-admin",
       "reporterId": "user-superadmin",
       "dueDate": "2026-10-08",
       "estimatedHours": 4,
@@ -82,7 +82,10 @@
       "id": "task-0pc78mm-mup6otq4",
       "tenantId": "tenant-main",
       "createdAt": "2026-10-01T06:59:30.556Z",
-      "updatedAt": "2026-12-04T14:58:38.402Z"
+      "updatedAt": "2026-12-04T14:58:40.670Z",
+      "assigneeIds": [
+        "user-admin"
+      ]
     },
     {
       "projectId": "proj-4yq0966-mup6nra1",
