@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-12-04T14:30:01.680Z",
+  "exportedAt": "2026-12-04T14:35:12.506Z",
   "tenants": [
     {
       "id": "tenant-main",
@@ -20,6 +20,26 @@
     }
   ],
   "projects": [
+    {
+      "name": "Telemetry Audit",
+      "key": "TA",
+      "description": "Temporary verification project",
+      "status": "ACTIVE",
+      "progress": 0,
+      "startDate": "2026-12-04",
+      "dueDate": "2027-02-02",
+      "managerId": "user-superadmin",
+      "budget": 500,
+      "spent": 0,
+      "teamMemberIds": [
+        "user-superadmin"
+      ],
+      "category": "Cloud Infrastructure",
+      "priority": "HIGH",
+      "color": "#4f46e5",
+      "id": "proj-aed4yk0-mx935bgq",
+      "tenantId": "tenant-main"
+    },
     {
       "name": "acharya",
       "key": "A",
@@ -178,6 +198,17 @@
   "sprints": [],
   "documents": [],
   "activities": [
+    {
+      "id": "act-vrfo4mw-mx935bgs",
+      "tenantId": "tenant-main",
+      "userId": "user-current",
+      "userName": "Current User",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80",
+      "action": "created new project",
+      "targetType": "PROJECT",
+      "targetName": "Telemetry Audit",
+      "timestamp": "2026-12-04T14:35:09.772Z"
+    },
     {
       "id": "act-w27pi7y-mx92xvmj",
       "tenantId": "tenant-main",
