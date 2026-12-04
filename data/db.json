@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-11-20T05:24:46.106Z",
+  "exportedAt": "2026-12-04T14:29:24.675Z",
   "tenants": [
     {
       "id": "tenant-main",
@@ -42,6 +42,28 @@
     }
   ],
   "tasks": [
+    {
+      "projectId": "proj-26ls7mc-mw9cthz2",
+      "title": "it iss still not morking",
+      "description": "Created via rapid inline task adder.",
+      "status": "BACKLOG",
+      "priority": "MEDIUM",
+      "assigneeId": "user-superadmin",
+      "reporterId": "user-superadmin",
+      "dueDate": "2026-12-11",
+      "estimatedHours": 4,
+      "loggedHours": 0,
+      "tags": [
+        "FastTrack"
+      ],
+      "subtasks": [],
+      "attachments": [],
+      "comments": [],
+      "id": "task-wh6htyn-mx92xvmc",
+      "tenantId": "tenant-main",
+      "createdAt": "2026-12-04T14:29:22.644Z",
+      "updatedAt": "2026-12-04T14:29:22.644Z"
+    },
     {
       "projectId": "proj-26ls7mc-mw9cthz2",
       "title": "hi",
@@ -156,6 +178,17 @@
   "sprints": [],
   "documents": [],
   "activities": [
+    {
+      "id": "act-w27pi7y-mx92xvmj",
+      "tenantId": "tenant-main",
+      "userId": "user-current",
+      "userName": "Current User",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80",
+      "action": "created new task",
+      "targetType": "TASK",
+      "targetName": "it iss still not morking",
+      "timestamp": "2026-12-04T14:29:22.651Z"
+    },
     {
       "id": "act-e6ri960-mwojbjcw",
       "tenantId": "tenant-main",
