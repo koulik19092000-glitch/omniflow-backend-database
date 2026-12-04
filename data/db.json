@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-12-04T14:51:26.870Z",
+  "exportedAt": "2026-12-04T14:51:53.180Z",
   "tenants": [
     {
       "id": "tenant-main",
@@ -554,18 +554,6 @@
       "designation": "Faculty Guide & Reviewer",
       "department": "Computer Science & Engineering",
       "joinedAt": "2026-10-01T06:46:35.503Z"
-    },
-    {
-      "name": "kl",
-      "email": "l@gmail.com",
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
-      "role": "member",
-      "status": "ACTIVE",
-      "designation": "Full Stack Developer",
-      "department": "Engineering",
-      "id": "user-6qbonon-mx93p64u",
-      "tenantId": "tenant-main",
-      "joinedAt": "2026-12-04T14:50:35.982Z"
     }
   ]
 }
