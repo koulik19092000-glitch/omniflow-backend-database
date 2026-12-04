@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportedAt": "2026-12-04T14:49:37.303Z",
+  "exportedAt": "2026-12-04T14:49:40.301Z",
   "tenants": [
     {
       "id": "tenant-main",
@@ -48,7 +48,7 @@
       "description": "Created via rapid inline task adder.",
       "status": "TODO",
       "priority": "MEDIUM",
-      "assigneeId": "user-admin",
+      "assigneeId": "",
       "reporterId": "user-admin",
       "dueDate": "2026-12-11",
       "estimatedHours": 4,
@@ -62,7 +62,8 @@
       "id": "task-pvakkxi-mx93nvat",
       "tenantId": "tenant-main",
       "createdAt": "2026-12-04T14:49:35.285Z",
-      "updatedAt": "2026-12-04T14:49:35.285Z"
+      "updatedAt": "2026-12-04T14:49:38.289Z",
+      "assigneeIds": []
     },
     {
       "projectId": "proj-26ls7mc-mw9cthz2",
